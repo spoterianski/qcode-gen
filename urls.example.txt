@@ -1,0 +1,10 @@
+# Форматы строк:
+#   https://example.com
+
+#   имя|https://example.com
+#   имя,https://example.com
+#   имя https://example.com
+
+страница-01|https://example.com/page/1
+страница-02|https://example.com/page/2
+https://example.com/page/3
